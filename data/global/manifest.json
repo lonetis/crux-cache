@@ -6120,12 +6120,141 @@
       "total_chunks": 20,
       "total_size": 663102117,
       "origins": 18070207
+    },
+    "202611": {
+      "year": 2026,
+      "month": 11,
+      "chunks": [
+        {
+          "chunk": 1,
+          "filename": "202611_1.csv",
+          "size": 30718264,
+          "origins": 909337
+        },
+        {
+          "chunk": 2,
+          "filename": "202611_2.csv",
+          "size": 31855259,
+          "origins": 909337
+        },
+        {
+          "chunk": 3,
+          "filename": "202611_3.csv",
+          "size": 31400706,
+          "origins": 909337
+        },
+        {
+          "chunk": 4,
+          "filename": "202611_4.csv",
+          "size": 31888826,
+          "origins": 909337
+        },
+        {
+          "chunk": 5,
+          "filename": "202611_5.csv",
+          "size": 32889650,
+          "origins": 909337
+        },
+        {
+          "chunk": 6,
+          "filename": "202611_6.csv",
+          "size": 32822396,
+          "origins": 909337
+        },
+        {
+          "chunk": 7,
+          "filename": "202611_7.csv",
+          "size": 33165087,
+          "origins": 909337
+        },
+        {
+          "chunk": 8,
+          "filename": "202611_8.csv",
+          "size": 32599393,
+          "origins": 909337
+        },
+        {
+          "chunk": 9,
+          "filename": "202611_9.csv",
+          "size": 33238560,
+          "origins": 909337
+        },
+        {
+          "chunk": 10,
+          "filename": "202611_10.csv",
+          "size": 34425221,
+          "origins": 909337
+        },
+        {
+          "chunk": 11,
+          "filename": "202611_11.csv",
+          "size": 34711128,
+          "origins": 909337
+        },
+        {
+          "chunk": 12,
+          "filename": "202611_12.csv",
+          "size": 33424989,
+          "origins": 909337
+        },
+        {
+          "chunk": 13,
+          "filename": "202611_13.csv",
+          "size": 33990313,
+          "origins": 909337
+        },
+        {
+          "chunk": 14,
+          "filename": "202611_14.csv",
+          "size": 33354768,
+          "origins": 909337
+        },
+        {
+          "chunk": 15,
+          "filename": "202611_15.csv",
+          "size": 33344289,
+          "origins": 909337
+        },
+        {
+          "chunk": 16,
+          "filename": "202611_16.csv",
+          "size": 33922858,
+          "origins": 909337
+        },
+        {
+          "chunk": 17,
+          "filename": "202611_17.csv",
+          "size": 33566975,
+          "origins": 909337
+        },
+        {
+          "chunk": 18,
+          "filename": "202611_18.csv",
+          "size": 35375607,
+          "origins": 909337
+        },
+        {
+          "chunk": 19,
+          "filename": "202611_19.csv",
+          "size": 35195939,
+          "origins": 909337
+        },
+        {
+          "chunk": 20,
+          "filename": "202611_20.csv",
+          "size": 26563579,
+          "origins": 687942
+        }
+      ],
+      "total_chunks": 20,
+      "total_size": 658453807,
+      "origins": 17965345
     }
   },
   "summary": {
-    "total_months": 46,
-    "total_size": 31079687427,
+    "total_months": 47,
+    "total_size": 31738141234,
     "earliest_month": "202301",
-    "latest_month": "202610"
+    "latest_month": "202611"
   }
 }

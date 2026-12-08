@@ -966,12 +966,33 @@
       "total_chunks": 2,
       "total_size": 39303105,
       "origins": 1112763
+    },
+    "202611": {
+      "year": 2026,
+      "month": 11,
+      "chunks": [
+        {
+          "chunk": 1,
+          "filename": "202611_1.csv",
+          "size": 31120621,
+          "origins": 895025
+        },
+        {
+          "chunk": 2,
+          "filename": "202611_2.csv",
+          "size": 7761048,
+          "origins": 208757
+        }
+      ],
+      "total_chunks": 2,
+      "total_size": 38881669,
+      "origins": 1103782
     }
   },
   "summary": {
-    "total_months": 46,
-    "total_size": 1937914950,
+    "total_months": 47,
+    "total_size": 1976796619,
     "earliest_month": "202301",
-    "latest_month": "202610"
+    "latest_month": "202611"
   }
 }

@@ -3,38 +3,38 @@
     {
       "id": "de",
       "name": "Cached Chrome User Experience Report - de",
-      "total_months": 46,
+      "total_months": 47,
       "earliest_month": "202301",
-      "latest_month": "202610",
-      "latest_origins": 1112763,
-      "total_size": 1937914950
+      "latest_month": "202611",
+      "latest_origins": 1103782,
+      "total_size": 1976796619
     },
     {
       "id": "global",
       "name": "Cached Chrome User Experience Report - global",
-      "total_months": 46,
+      "total_months": 47,
       "earliest_month": "202301",
-      "latest_month": "202610",
-      "latest_origins": 18070207,
-      "total_size": 31079687427
+      "latest_month": "202611",
+      "latest_origins": 17965345,
+      "total_size": 31738141234
     },
     {
       "id": "jp",
       "name": "Cached Chrome User Experience Report - jp",
-      "total_months": 46,
+      "total_months": 47,
       "earliest_month": "202301",
-      "latest_month": "202610",
-      "latest_origins": 1235997,
-      "total_size": 2080716137
+      "latest_month": "202611",
+      "latest_origins": 1208730,
+      "total_size": 2122181830
     },
     {
       "id": "us",
       "name": "Cached Chrome User Experience Report - us",
-      "total_months": 46,
+      "total_months": 47,
       "earliest_month": "202301",
-      "latest_month": "202610",
-      "latest_origins": 3297581,
-      "total_size": 5974226825
+      "latest_month": "202611",
+      "latest_origins": 3235086,
+      "total_size": 6092896528
     }
   ],
   "total_datasets": 4
